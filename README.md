@@ -85,7 +85,7 @@ curl -X DELETE http://localhost:3000/api/todos/1
 curl -X PATCH http://localhost:3000/api/todos/1/toggle
 
 # Установка
-git clone https://github.com/SherelW/todoAPP.git
-cd todoAPP
+git clone https://github.com/ignat12344/kr5tip.git
+cd kr5tip
 npm install
 npm run dev
